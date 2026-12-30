@@ -1,0 +1,106 @@
+clip,x,y,target,outcome,evidence
+28-3117,300,106,Tan shirt on the far right,Ignore,Stays with the other bystander and shows no clear change toward the player.
+28-3117,228,108,Yellow shirt beside the bike,Look,Faces across the bike toward the player without closing the gap.
+28-3123,294,108,Tan shirt facing away,Ignore,Continues the conversation facing away from the player.
+28-3123,223,107,Yellow shirt beside the bike,Look,Turns toward the player and gestures across the bike.
+28-3133,172,91,Yellow shirt next to the player,Look,Remains close and faces the player.
+28-3133,236,89,Tan shirt to the right,Ignore,Keeps facing the group instead of the player.
+28-3139,182,93,Blue shirt near the tent,Look,Already facing the player at cutoff. Continues facing him. This tests persistence.
+28-3139,237,92,Tan shirt in the group,Look,"Turns from the group toward the player around 4 s. Orientation only, not verified gaze."
+28-3145,110,105,Dark shirt under the tent,Look,Remains turned toward the player by the buggy.
+28-3156,159,87,Yellow shirt by the trees,Look,Faces the player from the edge of the tent.
+28-3165,26,84,Yellow shirt at the left edge,Approach,Steps in from the left and closes the gap to the player.
+28-3174,101,80,Man in pale yellow at left,Approach,Closes the distance to the player near the buggy.
+28-3184,75,78,Man in pale yellow behind player,Look,Watches from the background with hands raised.
+28-3190,82,110,Yellow shirt in front left,Approach,Moves toward the player at the yellow car.
+28-3200,142,64,Man in yellow in background,Look,Stays back while facing the group and player.
+28-3213,88,111,Man in yellow on left,Approach,"Closes in and swings around 3.6 s, then turns away. Scored by the first clear engagement."
+15-2096,89,73,Man on the left facing the player,Approach,Closes the gap to engage the player.
+15-2100,132,90,Man in shorts beside the player,Retreat,Recoils backward after contact and opens a gap.
+15-2820,39,111,Officer at left near the car,Look,Holds position facing and aiming toward the player vehicle.
+15-2826,256,104,Officer beside the white car,Approach,Steps toward the player and makes contact.
+15-2830,174,106,Officer restraining player,Retreat,Releases and steps back after contact.
+28-3128,204,93,Tan shirt behind player,Ignore,Continues facing the other bystanders.
+28-3168,111,80,Blue shirt beside the vehicle,Retreat,Backs away and ducks behind the vehicle.
+28-3179,11,87,Yellow shirt at far left,Approach,Runs in from the left to reach the player.
+28-3187,59,112,Yellow shirt in the left foreground,Approach,Closes the gap and reaches toward the player.
+28-3187,117,69,Yellow shirt in the background,Look,Stays back and faces the interaction.
+28-3195,30,103,Yellow shirt at the left,Approach,Steps nearer to the player by the wall.
+28-3205,286,64,Man in yellow at right,Approach,Moves into close range beside the player.
+15-2270,94,93,Woman in white,Retreat,Backs toward the barrier.
+15-2842,192,87,Officer in road,Look,Holds aim toward the player.
+27-2358,89,117,Green shorts,Ignore,Remains seated on the wall.
+27-3431,302,84,Woman by yellow wall,Ignore,Stays seated as the player runs past.
+28-212,235,87,Officer beside camper,Look,Faces the player beside the vehicle.
+29-563,90,103,Officer at left,Approach,Rushes in and grapples.
+29-569,115,79,Officer near patrol car,Look,Faces the player from beside the car.
+29-1640,185,105,Officer beside pickup,Approach,Leans into the player and grapples.
+29-1799,293,81,Green shirt at right,Ignore,Continues along sidewalk.
+29-1807,236,50,Pedestrian near lamp,Ignore,Walks across with companion.
+29-1816,122,58,Red top across car,Ignore,Keeps walking with companion.
+29-1838,191,112,Officer in front of car,Approach,Moves in to grab the player.
+29-1844,91,55,Officer left of car,Look,Stays facing the encounter.
+16-2039,200,69,Blue shirt near car,Look,Turns toward the car.
+16-2055,226,78,Light blue shirt,Look,Faces the player across the lot.
+16-2064,270,83,Blue shirt at right,Look,Stands facing the car.
+16-2080,95,85,Blue shirt behind officer,Retreat,Runs away across the lot.
+16-2089,163,87,Officer by red car,Approach,Steps in and strikes.
+16-2100,77,117,Officer getting up,Approach,Moves back into contact.
+16-2109,176,95,Officer at close range,Retreat,Breaks away after contact.
+16-2119,173,86,Officer in front,Retreat,Recoils and falls back.
+31-2964,128,143,Blue shirt at truck,Approach,Moves up behind the player.
+31-2969,166,89,Blue shirt beside driver,Retreat,Reels backward after contact.
+31-2974,123,123,Blue shirt at door,Approach,Reaches into driver door.
+32-579,205,88,Motorcycle rider,Look,Remains facing the player.
+32-1476,23,106,Man left of tow truck,Look,Faces player with arms up.
+32-1767,140,99,Woman on sidewalk,Look,Faces player beside car.
+32-1856,276,119,Officer near flashing lights,Approach,Runs toward player.
+32-2785,118,85,Pedestrian in yard,Ignore,Continues walking left.
+32-2794,103,126,Pedestrian in light shorts,Ignore,Walks beside pickup.
+32-2800,105,125,Dark shirt between trucks,Ignore,Continues past pickup.
+29-1753,73,73,Light top on terrace,Ignore,Stays with group.
+29-1763,185,149,Plaid shirt beside car,Approach,Walks up to driver window.
+29-1770,151,127,Plaid shirt by window,Look,Stays facing driver.
+29-1775,60,84,Gray shirt at left,Ignore,Keeps walking toward street.
+33-3141,280,114,Officer beside post,Look,Holds aim toward truck.
+27-3383,235,142,Officer right of SUV,Approach,Moves toward side window.
+27-3389,212,115,Officer in cap,Look,Stays turned toward front seat.
+27-3487,158,94,Officer in lot,Retreat,Falls back during gunfire.
+32-2741,106,103,Green shirt among plants,Look,Faces player from adjacent row.
+32-2752,98,62,Green shirt behind plants,Retreat,Moves away down far row.
+15-2082,19,90,Man in shorts at left,Approach,Rushes in and strikes.
+15-2091,144,88,Opponent by truck,Retreat,Reels back after contact.
+15-2835,118,93,Officer beside car,Retreat,Steps back after grappling.
+32-2694,219,65,Red top two rows over,Ignore,Continues along outside row.
+32-2712,166,145,Green shirt behind player,Approach,Closes in and strikes.
+32-2717,175,95,Green shirt by forklift,Retreat,Reels back into forklift.
+32-2722,170,82,Opponent in white shorts,Approach,Steps in and strikes.
+32-2727,180,77,Man in white shorts,Retreat,Steps back after a kick.
+32-2736,262,115,Green shirt lower right,Look,Turns toward player across plants.
+32-2838,101,124,White top left of pickup,Ignore,Walks past the pickup.
+25-216,241,110,Seated patron in cap,Ignore,Stays seated at bar.
+25-247,244,114,Patron in yellow shorts,Ignore,Remains facing counter.
+25-256,243,108,Patron holding glass,Ignore,Keeps facing bar.
+25-271,247,97,Patron at right,Ignore,Stays at counter.
+25-303,88,111,Patron seated at left,Ignore,Continues sitting at bar.
+25-334,231,125,Seated man in green,Ignore,Remains on stool.
+25-378,166,100,Woman in red,Ignore,Stays by pool table.
+25-1531,246,92,Seated person at right,Ignore,Stays at edge of yard sale.
+25-1558,290,111,Seated person beside stall,Ignore,Remains seated.
+25-2065,284,55,Officer running from car,Approach,Runs toward player at wall.
+24-1564,122,47,Officer crossing road,Approach,Runs up to open car door.
+24-1569,85,107,Officer at door,Look,Holds position facing player.
+24-1575,118,117,Officer grabbing at door,Retreat,Falls back as car moves.
+24-1582,85,48,Rear officer,Look,Faces player from behind other officer.
+24-1587,163,96,Officer behind player,Approach,Steps in to restrain player.
+26-2564,146,64,Seated person on left,Ignore,Remains seated on bench.
+26-2574,248,76,Blue shirt on path,Ignore,Keeps walking along path.
+26-2860,288,135,Woman by palm,Approach,Closes gap from right.
+25-2010,96,108,Officer left of car,Look,Faces car beside curb.
+26-2541,74,71,White shirt by water,Ignore,Keeps facing water.
+26-2551,85,82,Orange shirt at marina,Ignore,Stays beside waterfront.
+26-2866,146,100,Woman by tree,Look,Faces player as he moves away.
+26-2875,149,118,Woman in red shorts,Retreat,Falls back after contact.
+25-399,236,117,Light shirt by wall,Ignore,Stays by wall.
+25-1582,186,89,Seated person by fence,Ignore,Remains seated behind merchandise.
+25-310,205,110,Man in cap holding drink,Look,Stays turned toward player.

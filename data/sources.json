@@ -1,0 +1,26 @@
+{
+  "part-015.mp4": {
+    "bytes": 1910847530,
+    "sha256": "9dccebc41b1cb5bc027a55fbeca65ac50a207248b726e9bd73cbc836355b893c"
+  },
+  "part-027.mp4": {
+    "bytes": 1723327214,
+    "sha256": "ef566b51397beb5e952c53ab78f84f7886a3089d4740568de009c05271584eca"
+  },
+  "part-028.mp4": {
+    "bytes": 2032227467,
+    "sha256": "b1e409eb878dfd2a3982a943cc406180d2bc377a53b4d058ec439b95d9fdcf83"
+  },
+  "part-029.mp4": {
+    "bytes": 1802363875,
+    "sha256": "c96894f786f02e8c676a2833ae1aa1d52faa0b87c53943b4df84278818a2c661"
+  },
+  "part-032.mp4": {
+    "bytes": 1815253189,
+    "sha256": "de61cbce3f7664584d3245369c2127de4c57332274fbd2dda05d488a23c18aec"
+  },
+  "part-043.mp4": {
+    "bytes": 2255906848,
+    "sha256": "93b184c79c63cf8b70beaad8e09299fbf61599520134292b84ca082f6b858a5d"
+  }
+}

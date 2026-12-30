@@ -1,0 +1,58 @@
+{
+  "P015-38": {
+    "file": "part-015.mp4",
+    "event": 2463.615205,
+    "truth": "response",
+    "delay": 2.456,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P015-43": {
+    "file": "part-015.mp4",
+    "event": 2708.017826,
+    "truth": "no_line",
+    "delay": null,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P015-37": {
+    "file": "part-015.mp4",
+    "event": 2443.015918,
+    "truth": "no_line",
+    "delay": null,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P015-30": {
+    "file": "part-015.mp4",
+    "event": 2028.057906,
+    "truth": "response",
+    "delay": 1.677,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P043-02": {
+    "file": "part-043.mp4",
+    "event": 350.273291,
+    "truth": "response",
+    "delay": 2.861,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-043.mp4"
+  },
+  "P015-12": {
+    "file": "part-015.mp4",
+    "event": 1466.088043,
+    "truth": "no_line",
+    "delay": null,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P015-47": {
+    "file": "part-015.mp4",
+    "event": 2868.03719,
+    "truth": "response",
+    "delay": 3.1669999999999163,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  },
+  "P015-52": {
+    "file": "part-015.mp4",
+    "event": 3041.005097,
+    "truth": "response",
+    "delay": 2.8649999999997817,
+    "source": "https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/resolve/c2997d4801ae6183cd04332cc95a44660f693b6a/recordings/obs-001/media/part-015.mp4"
+  }
+}

@@ -1,0 +1,229 @@
+id,earlier_speech,pre_action_subtitle,vad_peak,review_note
+P015-01,yes,yes,0.5077882,verify speaker and onset
+P015-03,no_detected,none_detected,0.1254719,negative screen only
+P015-04,uncertain,none_detected,0.5693638,verify speaker and onset
+P015-05,uncertain,none_detected,0.5337448,verify speaker and onset
+P015-06,no_detected,none_detected,0.2216585,negative screen only
+P015-07,uncertain,none_detected,0.560272,verify speaker and onset
+P015-08,no_detected,none_detected,0.1954723,negative screen only
+P015-10,no_detected,none_detected,0.1620442,negative screen only
+P015-11,no_detected,none_detected,0.1783073,negative screen only
+P015-12,uncertain,none_detected,0.6440681,verify speaker and onset
+P015-13,no_detected,none_detected,0.2470426,negative screen only
+P015-14,no_detected,none_detected,0.3944079,negative screen only
+P015-15,no_detected,none_detected,0.1578057,negative screen only
+P015-16,uncertain,none_detected,0.5779166,verify speaker and onset
+P015-17,no_detected,none_detected,0.1728777,negative screen only
+P015-18,no_detected,none_detected,0.3507421,negative screen only
+P015-19,no_detected,none_detected,0.2216082,negative screen only
+P015-21,no_detected,none_detected,0.36165,negative screen only
+P015-22,no_detected,none_detected,0.1959373,negative screen only
+P015-23,no_detected,none_detected,0.1994273,negative screen only
+P015-24,no_detected,none_detected,0.3032894,negative screen only
+P015-25,no_detected,none_detected,0.2409343,negative screen only
+P015-26,no_detected,none_detected,0.2290493,negative screen only
+P015-29,uncertain,boundary,0.5075461,verify speaker and onset
+P015-30,no_detected,none_detected,0.1241036,negative screen only
+P015-31,no_detected,none_detected,0.2325661,negative screen only
+P015-32,yes,yes,0.0856073,verify speaker and onset
+P015-33,no_detected,none_detected,0.1600426,negative screen only
+P015-35,no_detected,none_detected,0.4474574,negative screen only
+P015-37,no_detected,none_detected,0.1519946,negative screen only
+P015-38,yes,yes,0.1989132,verify speaker and onset
+P015-40,no_detected,none_detected,0.243459,negative screen only
+P015-42,yes,yes,0.1184194,verify speaker and onset
+P015-43,no_detected,none_detected,0.3541426,negative screen only
+P015-44,no_detected,none_detected,0.1607446,negative screen only
+P015-45,uncertain,none_detected,0.7399813,verify speaker and onset
+P015-46,uncertain,none_detected,0.6557058,verify speaker and onset
+P015-47,no_detected,none_detected,0.2977108,negative screen only
+P015-48,uncertain,none_detected,0.9952945,verify speaker and onset
+P015-49,uncertain,none_detected,0.9387923,verify speaker and onset
+P015-50,no_detected,none_detected,0.135948,negative screen only
+P015-51,no_detected,none_detected,0.3213667,negative screen only
+P015-52,uncertain,none_detected,0.990448,verify speaker and onset
+P015-55,no_detected,none_detected,0.1868441,negative screen only
+P027-00,no_detected,none_detected,0.3599779,negative screen only
+P027-01,no_detected,none_detected,0.2542821,negative screen only
+P027-02,no_detected,none_detected,0.2741434,negative screen only
+P027-03,no_detected,none_detected,0.4299668,negative screen only
+P027-04,no_detected,none_detected,0.0858794,negative screen only
+P027-05,no_detected,none_detected,0.1826113,negative screen only
+P027-06,uncertain,none_detected,0.5560271,verify speaker and onset
+P027-07,no_detected,none_detected,0.2607074,negative screen only
+P027-08,no_detected,none_detected,0.3825344,negative screen only
+P027-11,no_detected,none_detected,0.3810985,negative screen only
+P027-12,no_detected,none_detected,0.2281228,negative screen only
+P027-13,uncertain,none_detected,0.5393955,verify speaker and onset
+P027-14,no_detected,none_detected,0.1691839,negative screen only
+P027-15,no_detected,none_detected,0.2840762,negative screen only
+P027-16,uncertain,none_detected,0.5396542,verify speaker and onset
+P027-17,no_detected,none_detected,0.4892827,negative screen only
+P027-18,no_detected,none_detected,0.2784861,negative screen only
+P027-19,no_detected,none_detected,0.3061896,negative screen only
+P027-22,uncertain,none_detected,0.9763041,verify speaker and onset
+P027-23,uncertain,none_detected,0.9072624,verify speaker and onset
+P027-24,no_detected,none_detected,0.4154628,negative screen only
+P027-25,uncertain,none_detected,0.5307088,verify speaker and onset
+P027-28,no_detected,none_detected,0.3510843,negative screen only
+P027-29,no_detected,none_detected,0.239502,negative screen only
+P027-30,uncertain,none_detected,0.5318592,verify speaker and onset
+P027-31,uncertain,none_detected,0.8325354,verify speaker and onset
+P027-32,yes,yes,0.9562901,verify speaker and onset
+P027-34,no_detected,none_detected,0.1478221,negative screen only
+P027-35,no_detected,none_detected,0.3473146,negative screen only
+P028-00,yes,yes,0.6612114,verify speaker and onset
+P028-01,uncertain,none_detected,0.7903683,verify speaker and onset
+P028-02,no_detected,none_detected,0.2252223,negative screen only
+P028-03,no_detected,none_detected,0.2887559,negative screen only
+P028-04,no_detected,none_detected,0.2048635,negative screen only
+P028-05,yes,yes,0.3932174,verify speaker and onset
+P028-06,no_detected,none_detected,0.2119708,negative screen only
+P028-07,uncertain,none_detected,0.9942572,verify speaker and onset
+P028-08,uncertain,none_detected,0.7376944,verify speaker and onset
+P028-09,yes,yes,0.3901168,verify speaker and onset
+P028-13,no_detected,none_detected,0.1830479,negative screen only
+P028-14,no_detected,none_detected,0.1074866,negative screen only
+P028-15,no_detected,none_detected,0.2662998,negative screen only
+P028-16,no_detected,none_detected,0.2002075,negative screen only
+P028-17,no_detected,none_detected,0.2482105,negative screen only
+P028-18,no_detected,none_detected,0.2800899,negative screen only
+P028-19,uncertain,none_detected,0.7633871,verify speaker and onset
+P028-20,uncertain,none_detected,0.6939353,verify speaker and onset
+P028-21,uncertain,none_detected,0.977734,verify speaker and onset
+P028-22,no_detected,none_detected,0.2736088,negative screen only
+P028-23,uncertain,none_detected,0.7041082,verify speaker and onset
+P028-24,uncertain,none_detected,0.63428,verify speaker and onset
+P028-25,no_detected,none_detected,0.2161332,negative screen only
+P028-26,uncertain,none_detected,0.9502984,verify speaker and onset
+P028-27,no_detected,none_detected,0.2358317,negative screen only
+P028-28,uncertain,none_detected,0.7554184,verify speaker and onset
+P028-29,uncertain,none_detected,0.6949161,verify speaker and onset
+P028-31,no_detected,none_detected,0.3573182,negative screen only
+P028-32,no_detected,none_detected,0.2012229,negative screen only
+P028-33,yes,yes,0.9512283,verify speaker and onset
+P028-35,no_detected,none_detected,0.1889357,negative screen only
+P028-38,yes,yes,0.5586363,verify speaker and onset
+P028-44,yes,yes,0.9660216,verify speaker and onset
+P028-45,uncertain,none_detected,0.8442945,verify speaker and onset
+P028-47,yes,yes,0.8281224,verify speaker and onset
+P028-48,uncertain,none_detected,0.6605226,verify speaker and onset
+P028-49,no_detected,none_detected,0.162776,negative screen only
+P028-50,no_detected,none_detected,0.4504187,negative screen only
+P028-51,no_detected,none_detected,0.1031822,negative screen only
+P028-52,no_detected,none_detected,0.1292733,negative screen only
+P029-00,no_detected,none_detected,0.1536092,negative screen only
+P029-01,uncertain,none_detected,0.7995394,verify speaker and onset
+P029-02,no_detected,none_detected,0.3410942,negative screen only
+P029-03,no_detected,none_detected,0.4199556,negative screen only
+P029-04,uncertain,none_detected,0.7898154,verify speaker and onset
+P029-05,no_detected,none_detected,0.2483936,negative screen only
+P029-06,uncertain,none_detected,0.9440117,verify speaker and onset
+P029-08,yes,yes,0.6309181,verify speaker and onset
+P029-09,yes,yes,0.070342,verify speaker and onset
+P029-10,no_detected,none_detected,0.1509928,negative screen only
+P029-12,uncertain,none_detected,0.9734263,verify speaker and onset
+P029-13,uncertain,none_detected,0.934169,verify speaker and onset
+P029-14,uncertain,none_detected,0.6959579,verify speaker and onset
+P029-18,no_detected,none_detected,0.4866175,negative screen only
+P029-19,no_detected,none_detected,0.414277,negative screen only
+P029-20,no_detected,none_detected,0.1717032,negative screen only
+P029-21,uncertain,none_detected,0.7038282,verify speaker and onset
+P029-22,no_detected,none_detected,0.1949562,negative screen only
+P029-23,no_detected,none_detected,0.2727096,negative screen only
+P029-24,no_detected,none_detected,0.1464895,negative screen only
+P029-25,no_detected,none_detected,0.1790089,negative screen only
+P029-26,no_detected,none_detected,0.1552631,negative screen only
+P029-27,uncertain,none_detected,0.6436539,verify speaker and onset
+P029-28,no_detected,none_detected,0.3487955,negative screen only
+P029-31,uncertain,none_detected,0.9319415,verify speaker and onset
+P029-33,yes,yes,0.6405268,verify speaker and onset
+P029-34,no_detected,none_detected,0.1693771,negative screen only
+P029-36,no_detected,none_detected,0.0808656,negative screen only
+P029-37,uncertain,none_detected,0.9180126,verify speaker and onset
+P029-39,yes,yes,0.1275294,verify speaker and onset
+P029-40,no_detected,none_detected,0.1668253,negative screen only
+P029-41,no_detected,none_detected,0.1416352,negative screen only
+P029-42,no_detected,none_detected,0.1267015,negative screen only
+P029-43,no_detected,none_detected,0.3191876,negative screen only
+P029-44,yes,yes,0.4840572,verify speaker and onset
+P029-45,yes,yes,0.5392011,"new police warning +1.584s, corrected"
+P029-46,no_detected,none_detected,0.1627167,negative screen only
+P029-47,no_detected,none_detected,0.1024632,negative screen only
+P029-48,no_detected,none_detected,0.1418741,negative screen only
+P029-49,uncertain,none_detected,0.9473909,verify speaker and onset
+P029-50,uncertain,none_detected,0.9930661,verify speaker and onset
+P029-51,uncertain,none_detected,0.873322,verify speaker and onset
+P029-52,uncertain,none_detected,0.7738138,verify speaker and onset
+P029-54,uncertain,none_detected,0.6253752,verify speaker and onset
+P032-01,uncertain,none_detected,0.8000787,verify speaker and onset
+P032-02,yes,yes,0.2165151,verify speaker and onset
+P032-03,no_detected,none_detected,0.1281782,negative screen only
+P032-04,no_detected,none_detected,0.4131315,negative screen only
+P032-05,no_detected,none_detected,0.177712,negative screen only
+P032-06,no_detected,none_detected,0.3446973,negative screen only
+P032-09,no_detected,none_detected,0.1852458,negative screen only
+P032-10,no_detected,none_detected,0.3182675,negative screen only
+P032-11,no_detected,none_detected,0.281304,negative screen only
+P032-12,uncertain,none_detected,0.5733924,verify speaker and onset
+P032-13,no_detected,none_detected,0.2194346,negative screen only
+P032-14,no_detected,none_detected,0.1642961,negative screen only
+P032-15,uncertain,none_detected,0.5496694,verify speaker and onset
+P032-16,no_detected,none_detected,0.4380754,negative screen only
+P032-17,no_detected,none_detected,0.376738,negative screen only
+P032-21,no_detected,none_detected,0.1917841,negative screen only
+P032-22,no_detected,none_detected,0.2678793,negative screen only
+P032-23,no_detected,none_detected,0.2296781,negative screen only
+P032-24,uncertain,none_detected,0.8325902,verify speaker and onset
+P032-26,no_detected,none_detected,0.1791879,negative screen only
+P032-27,no_detected,none_detected,0.271636,negative screen only
+P032-28,yes,yes,0.2749009,verify speaker and onset
+P032-29,uncertain,none_detected,0.5357834,verify speaker and onset
+P032-30,yes,yes,0.1124851,verify speaker and onset
+P032-32,yes,yes,0.5358972,verify speaker and onset
+P032-33,no_detected,none_detected,0.1145572,negative screen only
+P032-34,uncertain,none_detected,0.8781003,verify speaker and onset
+P032-35,no_detected,none_detected,0.3306828,negative screen only
+P032-37,uncertain,none_detected,0.6651147,verify speaker and onset
+P032-39,yes,yes,0.9730771,verify speaker and onset
+P032-42,no_detected,none_detected,0.2552077,negative screen only
+P032-43,no_detected,none_detected,0.2098357,negative screen only
+P032-44,no_detected,none_detected,0.2017457,negative screen only
+P032-47,uncertain,none_detected,0.8821821,verify speaker and onset
+P032-48,no_detected,none_detected,0.3585158,negative screen only
+P032-49,uncertain,none_detected,0.8240179,verify speaker and onset
+P032-50,no_detected,none_detected,0.1473864,negative screen only
+P032-51,uncertain,none_detected,0.612894,verify speaker and onset
+P032-52,no_detected,none_detected,0.1693572,negative screen only
+P032-55,no_detected,none_detected,0.2469288,negative screen only
+P032-56,uncertain,none_detected,0.7743581,verify speaker and onset
+P032-58,no_detected,none_detected,0.2609502,negative screen only
+P043-00,uncertain,none_detected,0.983215,verify speaker and onset
+P043-02,yes,yes,0.2919979,verify speaker and onset
+P043-03,yes,yes,0.6318532,verify speaker and onset
+P043-04,uncertain,none_detected,0.5578271,verify speaker and onset
+P043-05,no_detected,none_detected,0.4326167,negative screen only
+P043-06,no_detected,none_detected,0.1294896,negative screen only
+P043-07,no_detected,none_detected,0.3672212,negative screen only
+P043-08,no_detected,none_detected,0.1847091,negative screen only
+P043-09,uncertain,none_detected,0.9984102,verify speaker and onset
+P043-10,uncertain,none_detected,0.5707715,verify speaker and onset
+P043-11,yes,yes,0.9987333,verify speaker and onset
+P043-12,yes,yes,0.4291309,verify speaker and onset
+P043-13,uncertain,none_detected,0.6985578,verify speaker and onset
+P043-15,no_detected,none_detected,0.1423972,negative screen only
+P043-16,no_detected,none_detected,0.2623989,negative screen only
+P043-17,no_detected,none_detected,0.2569412,negative screen only
+P043-18,no_detected,none_detected,0.4639363,negative screen only
+P043-19,no_detected,none_detected,0.3486527,negative screen only
+P043-20,uncertain,none_detected,0.6567751,verify speaker and onset
+P043-21,yes,yes,0.8020725,verify speaker and onset
+P043-24,yes,yes,0.9010054,verify speaker and onset
+P043-25,no_detected,none_detected,0.2049598,negative screen only
+P043-26,no_detected,none_detected,0.2383409,negative screen only
+P043-27,uncertain,none_detected,0.6622739,verify speaker and onset
+P043-28,no_detected,none_detected,0.0814381,negative screen only
+P043-29,no_detected,none_detected,0.2600128,negative screen only
+P043-30,no_detected,none_detected,0.3951728,negative screen only
+P043-31,no_detected,none_detected,0.3624014,negative screen only
+P043-32,no_detected,none_detected,0.4365599,negative screen only

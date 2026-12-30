@@ -1,2 +1,5 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+*.npz binary
+*.npy binary
+*.zip binary
+*.csv text eol=lf
+*.py text eol=lf
