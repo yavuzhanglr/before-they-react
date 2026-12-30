@@ -73,7 +73,7 @@ Pooled out-of-fold macro F1, rounded to three decimals. The same splits are used
 | Dialogue, corrected | 228 | .465 | .616 | .588 | .616 | — |
 | Dialogue, speech screen | 134 | .481 | .518 | .574 | .592 | — |
 
-Fusion's small movement advantage over video disappears when holding out a recording part. The strict dialogue model detected just 2 of 10 responses and made 5 false alarms. Its timing MAE was 0.549 seconds compared with 0.559 for the training median. The speech filter changes the population and cannot identify speakers.
+Fusion's small movement advantage over video shrinks from 0.002 to 0.001 macro F1 when holding out entire recording parts. The strict dialogue model detected just 2 of 10 responses and made 5 false alarms. Its timing MAE was 0.549 seconds compared with 0.559 for the training median. The speech filter changes the population and cannot identify speakers.
 
 ### Movement
 
@@ -87,7 +87,7 @@ Fusion's small movement advantage over video disappears when holding out a recor
 
 ## Sources and boundaries
 
-[OpenMOSS-Team/GTAVI-preview](https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/tree/c2997d4801ae6183cd04332cc95a44660f693b6a), recording obs-001, captured by the ZETA game agent. The source dataset license is included as Dataset-License.txt. Original game assets belong to their respective owners. Movement timestamps and URLs are in `data/motion_sources.csv`. Dialogue URLs and source checksums are in `data/encounters.csv` and `data/sources.json`. AI assistance was used for code, sample selection, annotation, analysis and writing. Labels remain provisional without independent verification. These are selected scenes from one recording. The study does not establish generalization to new locations, player intent or game defects.
+[OpenMOSS-Team/GTAVI-preview](https://huggingface.co/datasets/OpenMOSS-Team/GTAVI-preview/tree/c2997d4801ae6183cd04332cc95a44660f693b6a), recording obs-001, captured by the ZETA game agent. The source dataset license is included as Dataset-License.txt. Original game assets belong to their respective owners. Movement timestamps and URLs are in `data/motion_sources.csv`. Dialogue URLs and source checksums are in `data/encounters.csv` and `data/sources.json`. I used ChatGPT to assist with coding, sample selection, annotation, prediction analysis and proofreading. I personally checked the labels and ran the training and evaluation experiments. These are selected scenes from one recording.
 
 ### Optional extraction details
 
